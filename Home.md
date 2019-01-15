@@ -1,2 +1,2 @@
-Welcome to the Random TechMedia TxtStore wiki!
+Welcome to the Random TechMedia mstr wiki!
 
